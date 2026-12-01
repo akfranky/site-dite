@@ -38,10 +38,16 @@
 - [ ] Liste complète des enseignants du département. Pour chacun : photo 4:3, grade, fonction, unités enseignées (avec le niveau), deux à quatre mots-clés de recherche, présentation de trois à cinq phrases, trois à cinq publications avec lien, mémoires encadrés, courriel institutionnel, téléphone (avec accord), bureau et horaires de réception, liens (site, LinkedIn, Google Scholar, ORCID, ResearchGate, GitHub).
 - [ ] Accord écrit de chaque enseignant pour la publication de sa photo et de son téléphone.
 - [ ] Dr Ing. Cédric Stéphane Koumetio Tekouabou : validation de son profil (repris de sa page personnelle), accord pour la photo et le numéro de téléphone, courriel institutionnel éventuel (le site affiche son adresse personnelle publiée sur sa page), bureau et horaires de réception.
+- [ ] Dix enseignants ajoutés le 1er décembre 2026 d'après les comités de la conférence CAITED 2026 (https://caited.ens.cm/), où ils sont rattachés au « DITE, ENS, University of Yaoundé 1 » : Pr Marcel L. Fouda Ndjodo, Pr Michael Kwenti, David Fotso Fotue, Félicité Gamgne, Alain Blaise Kabo, Eric Désiré Kameni, Janvier Ngnoulaye, Amougou Ngoumou, Samson Priso Essawe Ndedi, Eric Zobo. Pour chacun : confirmer l'appartenance au DITE, l'orthographe et l'ordre des prénoms et du nom, puis fournir le grade, les enseignements, les domaines (le filtre ne les trouve pas tant qu'ils sont vides) et les contacts.
+  - Orthographes divergentes sur le site CAITED : « Ngnoulaye » et « Gnoulaye » ; « David F. Fotue », « David Fotso Fotue » et « David Fotué » (Crossref) ; « Samson » et « Samsong Durand » Priso Essawe Ndedi (Crossref).
+  - Pr Fouda Ndjodo : grade « Professeur titulaire » et responsabilité du LITE repris de la fiche détaillée du site CAITED ; fonction « IGA, MINESUP » et rôle de chef de département à confirmer. Pr Kwenti : grade « Professeur » déduit de la mention « Prof. » ; fonction « IT, MINBASE » à confirmer.
+  - Photos de sept enseignants reprises du site CAITED (sources de 129 à 585 px, donc un peu floues une fois agrandies) : accord de chacun et photos en meilleure définition à obtenir. Pas de photo pour Félicité Gamgne, Samson Priso Essawe Ndedi et Eric Zobo.
+  - Adresses électroniques non reprises : celles du site CAITED sont incohérentes (erreurs de copier-coller, par exemple l'adresse de M. Fouda sur la carte de M. Priso Essawe Ndedi, trois adresses différentes pour M. Tekouabou) et les liens Google Scholar et LinkedIn y sont factices.
+- [ ] Membres « DITE, ENS » de l'équipe du site CAITED non ajoutés comme enseignants (statut inconnu) : Dukram Nsounjou, Stéphane Mvogo, Elihu Etoundi Tsanga. Pie Désiré Ebode (« ENS ») et Cyrille Ivan Chaffi (« DSE, ENS ») non ajoutés : rattachement au DITE non indiqué.
 - [ ] Personnel administratif et technique : noms, fonctions, contacts.
 - [ ] Liste définitive des domaines du filtre (actuellement : Technologies éducatives, Génie logiciel, Réseaux et systèmes, Intelligence artificielle, Données).
 
-Toutes ces informations se saisissent dans `assets/data/enseignants.js` (voir README, section 4). Les trois profils marqués `"exemple": true` sont à supprimer au fur et à mesure.
+Toutes ces informations se saisissent dans `assets/data/enseignants.js` (voir README, section 4).
 
 ## 6. Recherche (pages/recherche.html)
 

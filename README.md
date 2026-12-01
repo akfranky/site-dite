@@ -99,7 +99,7 @@ Le site doit fonctionner en ouvrant les fichiers directement (double-clic). Dans
 | `liens` | `site`, `linkedin`, `scholar`, `orcid`, `researchgate`, `github`, `dblp` : une icône n'apparaît que si le lien est rempli |
 | `source` | Adresse d'où viennent les informations, ou `""` |
 
-3. Supprimez un bloc d'exemple (`"exemple": true`) chaque fois qu'un vrai profil le remplace.
+3. Un profil `"exemple": true` sert seulement de démonstration (étiquette « Profil d'exemple »).
 4. Dans `pages/recherche.html`, ajoutez le nom de l'enseignant dans ses domaines, avec le lien `profil.html?id=dupont`.
 5. Vérifiez : `python outils/verifier_liens.py` signale un JSON mal écrit (virgule en trop, guillemet oublié), un identifiant en double, une photo introuvable ou un lien vers un profil inexistant. Ouvrez ensuite `pages/enseignants.html` et la nouvelle fiche dans le navigateur.
 
