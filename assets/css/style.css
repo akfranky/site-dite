@@ -325,12 +325,32 @@ a:hover { text-decoration-thickness: 2px; }
   font-weight: 600;
   position: relative;
   white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: .4rem;
 }
+.site-nav .dropdown-toggle::after { align-self: center; }
+.nav-icone {
+  width: 1.05em;
+  height: 1.05em;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: .8;
+}
+.site-nav .nav-link:hover .nav-icone,
+.site-nav .nav-link.active .nav-icone,
+.site-nav .dropdown-item.active .nav-icone { opacity: 1; }
+.site-nav .dropdown-item { display: flex; align-items: center; gap: .5rem; }
+.site-nav .nav-link.active .nav-icone { color: var(--dite-ocre); }
 @media (min-width: 1200px) {
   .brand-nom { font-size: .9rem; max-width: 15.5rem; }
   .site-nav .nav-link { padding-left: .55rem !important; padding-right: .55rem !important; }
-  .site-nav .nav-link.active::after,
-  .site-nav .nav-link.show::after {
+  .site-nav .nav-link.active::before,
+  .site-nav .nav-link.show::before {
     content: "";
     position: absolute;
     left: .55rem;

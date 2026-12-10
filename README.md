@@ -23,6 +23,7 @@ site-dite/
 │   ├── enseignants.html              Cartes des enseignants (construites à partir des données)
 │   ├── profil.html                   Page de profil unique : profil.html?id=tekouabou
 │   ├── recherche.html                Domaines, mémoires, publications, séminaires
+│   ├── projets.html                  Projets du département, de recherche et d'étudiants
 │   ├── etudiants.html                Emplois du temps, calendrier, ressources, documents
 │   ├── actualites.html               Liste des actualités
 │   ├── actualite.html                Article : suspension du recrutement des auditeurs libres

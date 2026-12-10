@@ -59,6 +59,12 @@ Toutes ces informations se saisissent dans `assets/data/enseignants.js` (voir RE
 - [ ] Publications des autres enseignants.
 - [ ] Programme des séminaires.
 
+## 6 bis. Projets (pages/projets.html)
+
+- [ ] Projets du département (institutionnels, partenariats) : intitulé, description de deux à quatre phrases, responsable, période, partenaires, lien éventuel, photo ou visuel (avec accord).
+- [ ] Projets de recherche des enseignants : intitulé, description, porteur et membres, financement éventuel, période, lien.
+- [ ] Projets d'étudiants à mettre en avant : intitulé, description, auteurs (avec leur accord), encadreur, année, lien vers une démonstration ou le code.
+
 ## 7. Espace étudiants (pages/etudiants.html)
 
 - [ ] Emplois du temps des niveaux 1 à 5 (PDF), avec leur date de mise à jour.
