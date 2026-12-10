@@ -94,4 +94,27 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     });
   });
+  /* 4. Carrousel de la banniere d'accueil ------------------------------
+   * Bouton pause/lecture (WCAG 2.2.2) ; pas de defilement automatique si
+   * l'utilisateur a demande a reduire les animations.
+   */
+  document.querySelectorAll('.btn-pause-carrousel').forEach(function (bouton) {
+    var cible = document.querySelector(bouton.getAttribute('data-carrousel'));
+    if (!cible || !window.bootstrap) { bouton.hidden = true; return; }
+    var carrousel = bootstrap.Carousel.getOrCreateInstance(cible);
+    var icone = bouton.querySelector('.bi');
+    var texte = bouton.querySelector('.visually-hidden');
+    function etat(enPause) {
+      if (enPause) { carrousel.pause(); } else { carrousel.cycle(); }
+      bouton.setAttribute('aria-pressed', enPause ? 'true' : 'false');
+      icone.className = 'bi ' + (enPause ? 'bi-play-fill' : 'bi-pause-fill');
+      texte.textContent = enPause ? 'Reprendre le défilement des images' : 'Mettre en pause le défilement des images';
+    }
+    bouton.addEventListener('click', function () {
+      etat(bouton.getAttribute('aria-pressed') !== 'true');
+    });
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      etat(true);
+    }
+  });
 });
