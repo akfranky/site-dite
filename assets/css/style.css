@@ -455,11 +455,12 @@ a:hover { text-decoration-thickness: 2px; }
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(90deg, rgba(30, 26, 23, .78) 0%, rgba(30, 26, 23, .5) 55%, rgba(30, 26, 23, .2) 100%),
-    radial-gradient(ellipse at 100% 0%, rgba(166, 61, 36, .45) 0%, rgba(166, 61, 36, 0) 55%);
+    linear-gradient(90deg, rgba(30, 26, 23, .62) 0%, rgba(30, 26, 23, .35) 55%, rgba(30, 26, 23, .1) 100%),
+    radial-gradient(ellipse at 100% 0%, rgba(166, 61, 36, .3) 0%, rgba(166, 61, 36, 0) 55%);
 }
 .hero-carrousel h1,
-.hero-carrousel p.lead { text-shadow: 0 2px 12px rgba(0, 0, 0, .45); }
+.hero-carrousel .surtitre,
+.hero-carrousel p.lead { text-shadow: 0 2px 10px rgba(0, 0, 0, .7), 0 1px 3px rgba(0, 0, 0, .6); }
 .btn-pause-carrousel {
   position: absolute;
   right: 1rem;
