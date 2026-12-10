@@ -246,35 +246,6 @@ window.DITE_ENSEIGNANTS =
     "source": ""
   },
   {
-    "id": "gamgne",
-    "exemple": false,
-    "titre": "",
-    "nom": "Félicité Gamgne",
-    "grade": "",
-    "grade_detail": "",
-    "fonction": "",
-    "depuis": "",
-    "photo": "",
-    "photo_alt": "",
-    "domaines": [],
-    "mots_cles_carte": [],
-    "presentation": [
-      "Enseignant au Département d'Informatique et des Technologies Éducatives (DITE) de l'ENS de Yaoundé. Membre du comité scientifique de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
-    ],
-    "enseignements": [],
-    "recherche": [],
-    "publications": [],
-    "note_publications": "",
-    "contacts": {
-      "courriel": "",
-      "telephone": "",
-      "adresse": "DITE, École Normale Supérieure, BP 47 Yaoundé",
-      "bureau": ""
-    },
-    "liens": {},
-    "source": "https://caited.ens.cm/"
-  },
-  {
     "id": "kabo",
     "exemple": false,
     "titre": "Dr",
