@@ -47,7 +47,6 @@ CONTRASTES = [
     ("#6B5E55", "#F6F1EA", "texte secondaire sur sable", 4.5),
     ("#852F1A", "#F6E4DD", "etiquettes Enseigne et categories", 4.5),
     ("#6B4A0F", "#FBEFD6", "etiquettes Recherche", 4.5),
-    ("#5A4512", "#FBF3E2", "bandeau de version de travail", 4.5),
     ("#FFFFFF", "#146C43", "badge Oui", 4.5),
     ("#1E1A17", "#EADFD1", "badge Non", 4.5),
     ("#A63D24", "#F6E4DD", "icones sur carre latérite clair", 3.0),

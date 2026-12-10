@@ -19,8 +19,16 @@ window.DITE_ENSEIGNANTS =
     ],
     "enseignements": [],
     "recherche": [],
-    "publications": [],
-    "note_publications": "",
+    "publications": [
+      {
+        "auteurs": "N. Amougou, M. Fouda",
+        "titre": "System Cost Estimating in Software Product Lines Using a Feature-Oriented Approach",
+        "source": "International Journal of Software Engineering and Computer Systems, vol. 12, n° 1",
+        "annee": "2026",
+        "lien": "https://journal.ump.edu.my/index.php/ijsecs/article/view/9184"
+      }
+    ],
+    "note_publications": "Publication cosignée avec un autre enseignant du département.",
     "contacts": {
       "courriel": "",
       "telephone": "",
@@ -34,50 +42,190 @@ window.DITE_ENSEIGNANTS =
     "id": "kwenti",
     "exemple": false,
     "titre": "Pr",
-    "nom": "Michael Kwenti",
+    "nom": "Michael Nkwenti Ndongfack",
     "grade": "Professeur",
-    "grade_detail": "Professeur",
-    "fonction": "",
-    "depuis": "",
+    "grade_detail": "Professeur (Research Professor)",
+    "fonction": "Titulaire de la chaire Commonwealth of Learning (COL) à l'Université de Yaoundé I (2026-2029)",
+    "depuis": "2014",
     "photo": "kwenti.webp",
-    "photo_alt": "Portrait de Michael Kwenti",
-    "domaines": [],
-    "mots_cles_carte": [],
-    "presentation": [
-      "Le site de la conférence CAITED le présente aussi comme IT au MINBASE.",
-      "Enseignant au Département d'Informatique et des Technologies Éducatives (DITE) de l'ENS de Yaoundé. Coprésident et membre du comité scientifique de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
+    "photo_alt": "Portrait de Michael Nkwenti Ndongfack",
+    "domaines": [
+      "tice"
     ],
-    "enseignements": [],
-    "recherche": [],
+    "mots_cles_carte": [
+      "Formation à distance",
+      "Technologies éducatives",
+      "IA en éducation"
+    ],
+    "presentation": [
+      "Titulaire d'un DIPET II en électrotechnique de l'ENSET de l'Université de Douala, il a obtenu, comme boursier allemand, un master en conception et mise en œuvre de l'e-learning à la Furtwangen University of Applied Sciences (Allemagne), puis, comme boursier du Commonwealth, un master en technologie éducative et ingénierie pédagogique à l'Open University Malaysia, où il a ensuite soutenu un doctorat en technologie éducative.",
+      "Il est inspecteur pédagogique principal chargé des technologies éducatives au ministère de l'Éducation de base du Cameroun et titulaire de la chaire Commonwealth of Learning (COL) à l'Université de Yaoundé I pour la période 2026-2029.",
+      "Ses travaux portent sur la formation ouverte et à distance, l'apprentissage soutenu par les technologies, les ressources éducatives libres, l'intelligence artificielle en éducation, le développement professionnel des enseignants et la transformation numérique des systèmes éducatifs au Cameroun et en Afrique. Il est coprésident et membre du comité scientifique de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
+    ],
+    "enseignements": [
+      "Pratique de classe (niveau 3)",
+      "Architecture et technologie des ordinateurs (niveau 4)",
+      "Méthodologie de la recherche (niveau 4)",
+      "E-learning et systèmes d'apprentissage numérique (niveau 5)",
+      "Encadrement de projets de recherche (niveau 5)"
+    ],
+    "recherche": [
+      "Formation ouverte et à distance",
+      "Technologie éducative et ingénierie pédagogique",
+      "Intelligence artificielle en éducation",
+      "Ressources éducatives libres",
+      "Développement professionnel et compétences numériques des enseignants"
+    ],
     "publications": [],
     "note_publications": "",
+    "contacts": {
+      "courriel": "michael.nkwenti@univ-yaounde1.cm",
+      "telephone": "+237 653 90 40 80",
+      "adresse": "DITE, École Normale Supérieure, BP 47 Yaoundé",
+      "bureau": ""
+    },
+    "liens": {
+      "site": "https://michaelnkwenti.org/",
+      "linkedin": "https://www.linkedin.com/in/sir-michael-n-nkwenti-11379a36",
+      "scholar": "https://scholar.google.com/citations?user=7xWAlNMAAAAJ&hl=en",
+      "researchgate": "https://www.researchgate.net/profile/Michael-N-Nkwenti"
+    },
+    "source": ""
+  },
+  {
+    "id": "ngoumou",
+    "exemple": false,
+    "titre": "Pr",
+    "nom": "Amougou Ngoumou",
+    "grade": "Maître de conférences",
+    "grade_detail": "Maître de conférences",
+    "fonction": "",
+    "depuis": "",
+    "photo": "ngoumou.png",
+    "photo_alt": "Portrait de Amougou Ngoumou",
+    "domaines": [
+      "logiciel"
+    ],
+    "mots_cles_carte": [
+      "Génie logiciel",
+      "Lignes de produits logiciels"
+    ],
+    "presentation": [
+      "Formé dans l'ancien système universitaire, il a suivi un cursus en informatique, option mathématiques (1993), puis en informatique de gestion : licence (1998), maîtrise (2000), DEA (2002) et doctorat (2011).",
+      "Recruté à l'IUT de Douala en 2003, il a rejoint l'École Normale Supérieure de Yaoundé en 2021. Ses travaux portent sur les lignes de produits logiciels.",
+      "Il est membre du comité de pilotage et du comité scientifique de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
+    ],
+    "enseignements": [
+      "Programmation en Java",
+      "Compilation",
+      "Analyse et conception des systèmes d'information",
+      "Architecture des logiciels",
+      "Génie logiciel"
+    ],
+    "recherche": [
+      "Lignes de produits logiciels"
+    ],
+    "publications": [
+      {
+        "auteurs": "N. Amougou, M. Fouda",
+        "titre": "System Cost Estimating in Software Product Lines Using a Feature-Oriented Approach",
+        "source": "International Journal of Software Engineering and Computer Systems, vol. 12, n° 1",
+        "annee": "2026",
+        "lien": "https://journal.ump.edu.my/index.php/ijsecs/article/view/9184"
+      }
+    ],
+    "note_publications": "Publication indiquée lors de l'entretien du 2 décembre 2026 ; références complétées d'après le site de la revue.",
     "contacts": {
       "courriel": "",
       "telephone": "",
       "adresse": "DITE, École Normale Supérieure, BP 47 Yaoundé",
+      "bureau": "Laboratoire 2"
+    },
+    "liens": {},
+    "source": ""
+  },
+  {
+    "id": "ebode-atangana",
+    "exemple": false,
+    "titre": "Dr",
+    "nom": "Pie Désiré Ebode Atangana",
+    "grade": "Assistant",
+    "grade_detail": "Assistant",
+    "fonction": "Responsable du niveau 2",
+    "depuis": "2007",
+    "photo": "ebode-atangana.webp",
+    "photo_alt": "Portrait de Pie Désiré Ebode Atangana",
+    "domaines": [
+      "tice"
+    ],
+    "mots_cles_carte": [
+      "Combinatoire",
+      "Théorie des graphes",
+      "Technologies éducatives"
+    ],
+    "presentation": [
+      "Titulaire d'un Ph.D. en sciences naturelles (recherche opérationnelle et cybernétique), option mathématiques discrètes (combinatoire), il enseigne au Département d'Informatique et des Technologies Éducatives de l'École Normale Supérieure de l'Université de Yaoundé I.",
+      "Ses centres d'intérêt scientifiques couvrent la combinatoire, la théorie des graphes, l'algorithmique, les mathématiques appliquées, les probabilités et la statistique, l'intelligence artificielle, l'analyse mathématique et la théorie des jeux."
+    ],
+    "enseignements": [
+      "Algorithmique (niveau 1)",
+      "Langages et expressions régulières (niveau 2)",
+      "Théorie des graphes (niveau 2)",
+      "Théorie des langages et compilation (niveau 2)"
+    ],
+    "recherche": [
+      "Combinatoire",
+      "Théorie des graphes",
+      "Théorie des jeux",
+      "Mathématiques appliquées",
+      "Intelligence artificielle",
+      "Technologies éducatives"
+    ],
+    "publications": [],
+    "note_publications": "",
+    "contacts": {
+      "courriel": "desire.ebode@univ-yaounde1.cm",
+      "telephone": "+237 682 59 71 76",
+      "adresse": "DITE, École Normale Supérieure, BP 47 Yaoundé",
       "bureau": ""
     },
     "liens": {},
-    "source": "https://caited.ens.cm/"
+    "source": ""
   },
   {
     "id": "fotso-fotue",
     "exemple": false,
-    "titre": "",
-    "nom": "David Fotso Fotue",
-    "grade": "Grade à préciser",
-    "grade_detail": "Grade à préciser",
-    "fonction": "",
-    "depuis": "",
+    "titre": "Dr",
+    "nom": "David Fotue",
+    "grade": "Chargé de cours",
+    "grade_detail": "Chargé de cours",
+    "fonction": "Responsable des niveaux 2 et 3 (cycle régulier)",
+    "depuis": "janvier 2020",
     "photo": "fotso-fotue.webp",
-    "photo_alt": "Portrait de David Fotso Fotue",
-    "domaines": [],
-    "mots_cles_carte": [],
-    "presentation": [
-      "Enseignant au Département d'Informatique et des Technologies Éducatives (DITE) de l'ENS de Yaoundé. Coprésident du comité de programme (TPC) de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
+    "photo_alt": "Portrait de David Fotue",
+    "domaines": [
+      "reseaux"
     ],
-    "enseignements": [],
-    "recherche": [],
+    "mots_cles_carte": [
+      "Réseaux et télécommunications",
+      "Internet des objets",
+      "Sécurité des réseaux"
+    ],
+    "presentation": [
+      "Titulaire depuis 2013 d'un doctorat en réseaux et communications de Télécom ParisTech (France), il est également enseignant visiteur et responsable du département Réseaux et télécommunications à l'Institut supérieur d'informatique et de gestion (ISIG) de Goma, en République démocratique du Congo.",
+      "Il est coprésident du comité de programme (TPC) de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
+    ],
+    "enseignements": [
+      "Administration systèmes et réseaux"
+    ],
+    "recherche": [
+      "Réseaux et télécommunications",
+      "Communications sans fil",
+      "Réseaux cellulaires (2G à 5G)",
+      "Réseaux de capteurs",
+      "Internet des objets",
+      "Logique combinatoire et sécurité des réseaux"
+    ],
     "publications": [
       {
         "auteurs": "S. C. K. Tékouabou, D. Fotué, M. Haddioui, S. Yuldashev, A. Pardayev",
@@ -87,23 +235,23 @@ window.DITE_ENSEIGNANTS =
         "lien": "https://doi.org/10.3390/mti10120126"
       }
     ],
-    "note_publications": "Publication cosignée avec un autre enseignant du département (Crossref). Liste complète à fournir par l'enseignant.",
+    "note_publications": "Publication cosignée avec un autre enseignant du département (Crossref).",
     "contacts": {
-      "courriel": "",
-      "telephone": "",
+      "courriel": "david.fotue@univ-yaounde1.cm",
+      "telephone": "+237 657 20 08 71",
       "adresse": "DITE, École Normale Supérieure, BP 47 Yaoundé",
       "bureau": ""
     },
     "liens": {},
-    "source": "https://caited.ens.cm/"
+    "source": ""
   },
   {
     "id": "gamgne",
     "exemple": false,
     "titre": "",
     "nom": "Félicité Gamgne",
-    "grade": "Grade à préciser",
-    "grade_detail": "Grade à préciser",
+    "grade": "",
+    "grade_detail": "",
     "fonction": "",
     "depuis": "",
     "photo": "",
@@ -129,50 +277,97 @@ window.DITE_ENSEIGNANTS =
   {
     "id": "kabo",
     "exemple": false,
-    "titre": "",
-    "nom": "Alain Blaise Kabo",
-    "grade": "Grade à préciser",
-    "grade_detail": "Grade à préciser",
-    "fonction": "",
-    "depuis": "",
+    "titre": "Dr",
+    "nom": "Alain Kabo Mbiada",
+    "grade": "Chargé de cours",
+    "grade_detail": "Chargé de cours",
+    "fonction": "Responsable du niveau 1",
+    "depuis": "2008",
     "photo": "kabo.webp",
-    "photo_alt": "Portrait de Alain Blaise Kabo",
-    "domaines": [],
-    "mots_cles_carte": [],
-    "presentation": [
-      "Enseignant au Département d'Informatique et des Technologies Éducatives (DITE) de l'ENS de Yaoundé. Coprésident du comité de programme (TPC) de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
+    "photo_alt": "Portrait de Alain Kabo Mbiada",
+    "domaines": [
+      "tice",
+      "logiciel",
+      "ia"
     ],
-    "enseignements": [],
-    "recherche": [],
+    "mots_cles_carte": [
+      "Génie logiciel",
+      "Technologies éducatives",
+      "Apprentissage de la programmation"
+    ],
+    "presentation": [
+      "Chercheur en informatique et en technologies éducatives à l'Université de Yaoundé I, il mène des travaux à l'intersection du génie logiciel et de la pédagogie de l'informatique, avec pour objectif principal de démocratiser et de faciliter l'apprentissage de la programmation dans l'enseignement supérieur.",
+      "Il est coprésident du comité de programme (TPC) de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
+    ],
+    "enseignements": [
+      "Développement web",
+      "Algorithmique",
+      "Programmation",
+      "Systèmes d'information",
+      "Bases de données"
+    ],
+    "recherche": [
+      "Génie logiciel",
+      "Systèmes d'information",
+      "Technologies éducatives",
+      "Apprentissage automatique",
+      "Intelligence artificielle"
+    ],
     "publications": [],
     "note_publications": "",
     "contacts": {
-      "courriel": "",
-      "telephone": "",
+      "courriel": "alain.kabo@univ-yaounde1.cm",
+      "telephone": "+237 677 28 65 60",
       "adresse": "DITE, École Normale Supérieure, BP 47 Yaoundé",
       "bureau": ""
     },
-    "liens": {},
-    "source": "https://caited.ens.cm/"
+    "liens": {
+      "linkedin": "https://www.linkedin.com/in/alain-kabo-6b96932bb/",
+      "scholar": "https://scholar.google.com/citations?user=pHJex2sAAAAJ&hl=en",
+      "github": "https://github.com/kmbiada12/",
+      "researchgate": "https://www.researchgate.net/profile/Alain-Kabo-Mbiada"
+    },
+    "source": ""
   },
   {
     "id": "kameni",
     "exemple": false,
-    "titre": "",
+    "titre": "Dr",
     "nom": "Eric Désiré Kameni",
-    "grade": "Grade à préciser",
-    "grade_detail": "Grade à préciser",
-    "fonction": "",
-    "depuis": "",
+    "grade": "Chargé de cours",
+    "grade_detail": "Chargé de cours",
+    "fonction": "Responsable du niveau 5",
+    "depuis": "décembre 2011",
     "photo": "kameni.webp",
     "photo_alt": "Portrait de Eric Désiré Kameni",
-    "domaines": [],
-    "mots_cles_carte": [],
-    "presentation": [
-      "Enseignant au Département d'Informatique et des Technologies Éducatives (DITE) de l'ENS de Yaoundé. Coprésident du comité de programme (TPC) de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
+    "domaines": [
+      "tice",
+      "logiciel",
+      "ia",
+      "donnees"
     ],
-    "enseignements": [],
-    "recherche": [],
+    "mots_cles_carte": [
+      "Intelligence artificielle",
+      "Apprentissage automatique",
+      "Technologies éducatives"
+    ],
+    "presentation": [
+      "Titulaire d'un diplôme supérieur en informatique, il est chargé de cours au Département d'Informatique de l'École Normale Supérieure de l'Université de Yaoundé I, où il exerce depuis décembre 2011. Son parcours est marqué par l'enseignement supérieur, l'encadrement des étudiants, le mentorat de jeunes chercheurs et l'accompagnement de travaux de recherche aux niveaux master et doctorat.",
+      "Ses activités scientifiques portent principalement sur l'intelligence artificielle, l'apprentissage automatique (machine learning), les technologies éducatives et la conception de systèmes intelligents pour l'apprentissage. Il développe actuellement des travaux sur la modélisation et l'évaluation de solutions numériques innovantes, notamment les simulations pédagogiques, les approches low-code et les modèles intelligents d'aide à la décision.",
+      "Ses travaux visent à produire des contributions scientifiques originales et à favoriser le transfert des innovations technologiques vers les contextes éducatifs et socio-économiques africains. Il est coprésident du comité de programme (TPC) de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
+    ],
+    "enseignements": [
+      "Algorithmes et programmation, programmation orientée objet (niveaux 2 et 4)",
+      "Ergonomie cognitive (niveau 5)",
+      "Systèmes d'exploitation (niveau 2)"
+    ],
+    "recherche": [
+      "Intelligence artificielle et apprentissage automatique",
+      "Technologies éducatives et IA en éducation",
+      "Modélisation et conception de systèmes intelligents",
+      "Ingénierie logicielle et langages spécifiques à un domaine (DSL)",
+      "Simulations pédagogiques et environnements numériques d'apprentissage"
+    ],
     "publications": [
       {
         "auteurs": "E. D. Kameni, C. S. Tekouabou Koumetio, M. Djoutieu Tegankong, S. D. Priso Essawe Ndedi",
@@ -182,33 +377,48 @@ window.DITE_ENSEIGNANTS =
         "lien": "https://doi.org/10.1201/9781003649885-4"
       }
     ],
-    "note_publications": "Publication cosignée avec un autre enseignant du département (Crossref). Liste complète à fournir par l'enseignant.",
+    "note_publications": "Publication cosignée avec un autre enseignant du département (Crossref).",
     "contacts": {
-      "courriel": "",
-      "telephone": "",
+      "courriel": "eric.kameni@univ-yaounde1.cm",
+      "telephone": "+237 675 30 10 45",
       "adresse": "DITE, École Normale Supérieure, BP 47 Yaoundé",
       "bureau": ""
     },
-    "liens": {},
-    "source": "https://caited.ens.cm/"
+    "liens": {
+      "linkedin": "https://www.linkedin.com/in/eric-d%C3%A9sir%C3%A9-kameni-23504a35/",
+      "scholar": "https://scholar.google.com/citations?user=3GoLd48AAAAJ&hl=en",
+      "researchgate": "https://www.researchgate.net/profile/Kameni-Eric-Desire"
+    },
+    "source": ""
   },
   {
     "id": "priso-essawe-ndedi",
     "exemple": false,
-    "titre": "",
-    "nom": "Samson Priso Essawe Ndedi",
-    "grade": "Grade à préciser",
-    "grade_detail": "Grade à préciser",
+    "titre": "Dr",
+    "nom": "Priso Essawe Ndedi",
+    "grade": "Chargé de cours",
+    "grade_detail": "Chargé de cours",
     "fonction": "",
-    "depuis": "",
+    "depuis": "2009",
     "photo": "",
     "photo_alt": "",
-    "domaines": [],
-    "mots_cles_carte": [],
-    "presentation": [
-      "Enseignant au Département d'Informatique et des Technologies Éducatives (DITE) de l'ENS de Yaoundé. Membre du comité de pilotage et du comité scientifique de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
+    "domaines": [
+      "tice",
+      "logiciel"
     ],
-    "enseignements": [],
+    "mots_cles_carte": [
+      "Technologies éducatives",
+      "Génie logiciel",
+      "Ressources éducatives numériques"
+    ],
+    "presentation": [
+      "Titulaire d'un doctorat en informatique de l'Université de Yaoundé I, il consacre ses travaux à la production de ressources éducatives numériques par les enseignants eux-mêmes et aux mécanismes qui rendent ces ressources efficaces pour les apprenants.",
+      "Il est membre du comité de pilotage et du comité scientifique de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
+    ],
+    "enseignements": [
+      "Algorithmique (niveaux 1, 2 et 4)",
+      "Bases de données (niveau 1)"
+    ],
     "recherche": [],
     "publications": [
       {
@@ -219,73 +429,66 @@ window.DITE_ENSEIGNANTS =
         "lien": "https://doi.org/10.1201/9781003649885-4"
       }
     ],
-    "note_publications": "Publication cosignée avec un autre enseignant du département (Crossref). Liste complète à fournir par l'enseignant.",
+    "note_publications": "Publication cosignée avec un autre enseignant du département (Crossref).",
     "contacts": {
-      "courriel": "",
-      "telephone": "",
+      "courriel": "samsonpriso@gmail.com",
+      "telephone": "+237 699 53 74 79",
       "adresse": "DITE, École Normale Supérieure, BP 47 Yaoundé",
       "bureau": ""
     },
     "liens": {},
-    "source": "https://caited.ens.cm/"
+    "source": ""
   },
   {
     "id": "ngnoulaye",
     "exemple": false,
-    "titre": "",
+    "titre": "M.",
     "nom": "Janvier Ngnoulaye",
-    "grade": "Grade à préciser",
-    "grade_detail": "Grade à préciser",
+    "grade": "Chargé de cours",
+    "grade_detail": "Chargé de cours",
     "fonction": "",
-    "depuis": "",
+    "depuis": "mars 2012",
     "photo": "ngnoulaye.webp",
     "photo_alt": "Portrait de Janvier Ngnoulaye",
-    "domaines": [],
-    "mots_cles_carte": [],
-    "presentation": [
-      "Enseignant au Département d'Informatique et des Technologies Éducatives (DITE) de l'ENS de Yaoundé. Membre du comité de pilotage et du comité scientifique de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
+    "domaines": [
+      "tice",
+      "reseaux",
+      "ia"
     ],
-    "enseignements": [],
-    "recherche": [],
+    "mots_cles_carte": [
+      "Didactique de l'informatique",
+      "Numérique éducatif",
+      "Cybersécurité"
+    ],
+    "presentation": [
+      "Titulaire d'un Ph.D. en technologie éducative, il mène des travaux de recherche en didactique de l'informatique et en numérique éducatif. Instructeur certifié du programme Cisco Networking Academy, il possède une expertise en ingénierie des réseaux et en cybersécurité.",
+      "Il est membre du comité de pilotage et du comité scientifique de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
+    ],
+    "enseignements": [
+      "Architecture des ordinateurs (niveau 1)",
+      "Introduction aux réseaux informatiques (niveau 1)",
+      "Ingénierie du e-learning (niveau 3)",
+      "Statistiques descriptives (niveau 4)",
+      "Administration systèmes et réseaux (Linux, Windows et Cisco)"
+    ],
+    "recherche": [
+      "Didactique de l'informatique",
+      "Numérique éducatif",
+      "Ingénierie des systèmes, réseaux et cybersécurité"
+    ],
     "publications": [],
     "note_publications": "",
     "contacts": {
-      "courriel": "",
-      "telephone": "",
+      "courriel": "janvier.ngnoulaye@univ-yaounde1.cm",
+      "telephone": "+237 656 40 21 36",
       "adresse": "DITE, École Normale Supérieure, BP 47 Yaoundé",
       "bureau": ""
     },
-    "liens": {},
-    "source": "https://caited.ens.cm/"
-  },
-  {
-    "id": "ngoumou",
-    "exemple": false,
-    "titre": "",
-    "nom": "Amougou Ngoumou",
-    "grade": "Grade à préciser",
-    "grade_detail": "Grade à préciser",
-    "fonction": "",
-    "depuis": "",
-    "photo": "ngoumou.webp",
-    "photo_alt": "Portrait de Amougou Ngoumou",
-    "domaines": [],
-    "mots_cles_carte": [],
-    "presentation": [
-      "Enseignant au Département d'Informatique et des Technologies Éducatives (DITE) de l'ENS de Yaoundé. Membre du comité de pilotage et du comité scientifique de la conférence CAITED 2026 (1er et 2 juillet 2026), organisée par le Laboratoire d'Informatique et des Technologies Éducatives (LITE) à l'ENS de Yaoundé."
-    ],
-    "enseignements": [],
-    "recherche": [],
-    "publications": [],
-    "note_publications": "",
-    "contacts": {
-      "courriel": "",
-      "telephone": "",
-      "adresse": "DITE, École Normale Supérieure, BP 47 Yaoundé",
-      "bureau": ""
+    "liens": {
+      "linkedin": "https://www.linkedin.com/in/janvier-ngnoulaye",
+      "scholar": "https://scholar.google.com/citations?user=naQRnxwAAAAJ&hl=fr"
     },
-    "liens": {},
-    "source": "https://caited.ens.cm/"
+    "source": ""
   },
   {
     "id": "tekouabou",
@@ -394,8 +597,8 @@ window.DITE_ENSEIGNANTS =
     "exemple": false,
     "titre": "",
     "nom": "Eric Zobo",
-    "grade": "Grade à préciser",
-    "grade_detail": "Grade à préciser",
+    "grade": "",
+    "grade_detail": "",
     "fonction": "",
     "depuis": "",
     "photo": "",

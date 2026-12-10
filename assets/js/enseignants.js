@@ -43,13 +43,14 @@
 
   function icone(nom) { return el('i', { className: 'bi ' + nom, 'aria-hidden': 'true' }); }
   function nomComplet(p) { return (p.titre ? p.titre + ' ' : '') + p.nom; }
-  function aCompleter(texte) { return el('p', { className: 'a-completer' }, [texte || 'À compléter']); }
+  var NA = '—'; /* information manquante */
+  function aCompleter() { return el('p', { className: 'a-completer' }, [NA]); }
 
   function photo(p, classe) {
     if (p.photo) {
       return el('img', { className: classe || 'photo', src: IMG + 'enseignants/' + p.photo, width: '480', height: '360', alt: p.photo_alt || 'Portrait de ' + p.nom });
     }
-    return el('div', { className: 'photo-vide' }, [icone('bi-person-fill'), el('span', {}, ['Photo, format 4:3'])]);
+    return el('div', { className: 'photo-vide' }, [icone('bi-person-fill')]);
   }
 
   function badgeExemple() {
@@ -66,7 +67,7 @@
       var corps = el('div', { className: 'card-body p-3 d-flex flex-column' }, [
         p.exemple ? badgeExemple() : null,
         el('h3', { className: 'h5 mb-1' }, [el('a', { className: 'stretched-link', href: 'profil.html?id=' + encodeURIComponent(p.id) }, [nomComplet(p)])]),
-        el('p', { className: 'grade small mb-2' }, [p.grade]),
+        el('p', { className: 'grade small mb-2' }, [p.grade || NA]),
         tags,
         el('span', { className: 'lien-fleche mt-auto' }, ['Voir le profil ', icone('bi-arrow-right')])
       ]);
@@ -95,10 +96,10 @@
 
     document.title = nomComplet(p) + ' | Enseignants du DITE, ENS Yaoundé';
     var meta = document.querySelector('meta[name="description"]');
-    if (meta) { meta.setAttribute('content', 'Profil de ' + p.nom + ', ' + p.grade.toLowerCase() + ' au DITE de l\'ENS de Yaoundé : parcours, enseignements, recherche, publications et contacts.'); }
+    if (meta) { meta.setAttribute('content', 'Profil de ' + p.nom + (p.grade ? ', ' + p.grade.toLowerCase() : '') + ' au DITE de l\'ENS de Yaoundé : parcours, enseignements, recherche, publications et contacts.'); }
     document.getElementById('profil-fil').textContent = p.nom;
     document.getElementById('profil-titre').textContent = nomComplet(p);
-    document.getElementById('profil-sous-titre').textContent = p.grade_detail + (p.depuis ? ' · au DITE depuis ' + p.depuis : '');
+    document.getElementById('profil-sous-titre').textContent = (p.grade_detail || NA) + (p.depuis ? ' · au DITE depuis ' + p.depuis : '');
 
     /* Colonne de gauche : photo, liens, contacts */
     var icones = el('ul', { className: 'icones-contact' }, LIENS.filter(function (l) { return valeurs[l.cle]; }).map(function (l) {
@@ -109,7 +110,7 @@
     var dl = el('dl', { className: 'profil-contacts mb-0' });
     function ligne(terme, valeur, lien) {
       dl.appendChild(el('dt', {}, [terme]));
-      dl.appendChild(valeur ? el('dd', {}, [lien ? el('a', { href: lien }, [valeur]) : valeur]) : el('dd', { className: 'a-completer' }, ['À compléter']));
+      dl.appendChild(valeur ? el('dd', {}, [lien ? el('a', { href: lien }, [valeur]) : valeur]) : el('dd', { className: 'a-completer' }, [NA]));
     }
     ligne('Courriel', contacts.courriel, contacts.courriel ? 'mailto:' + contacts.courriel : '');
     ligne('Téléphone', contacts.telephone, contacts.telephone ? 'tel:' + contacts.telephone.replace(/\s/g, '') : '');
@@ -138,16 +139,16 @@
         ', ' + pub.annee + '. ',
         pub.lien ? el('a', { href: pub.lien }, [pub.lien.replace('https://doi.org/', 'doi:')]) : null
       ]);
-    })) : aCompleter('Trois à cinq publications ou projets, avec lien.');
+    })) : aCompleter();
 
     var principal = el('div', { className: 'col-lg-8' }, [].concat(
-      section('Présentation', (p.presentation || []).length ? p.presentation.map(function (t) { return el('p', {}, [t]); }) : [aCompleter('Trois à cinq phrases sur le parcours et les travaux en cours, validées par l\'enseignant.')], true),
+      section('Présentation', (p.presentation || []).length ? p.presentation.map(function (t) { return el('p', {}, [t]); }) : [aCompleter()], true),
       section('Enseignements à l\'ENS', [listeTags(p.enseignements, 'tag-enseigne')]),
       section('Domaines de recherche', [listeTags(p.recherche, 'tag-recherche'),
         el('p', {}, [el('a', { className: 'lien-fleche', href: 'recherche.html#domaines' }, ['Les domaines de recherche du département ', icone('bi-arrow-right')])])]),
       section('Publications récentes', [pubs,
         p.note_publications ? el('p', { className: 'small text-secondary' }, [p.note_publications]) : null]),
-      p.source ? [el('p', { className: 'sources' }, ['Source : ', el('a', { href: p.source }, ['page personnelle de l\'enseignant']), '. Profil à faire valider par l\'intéressé.'])] : [],
+      p.source ? [el('p', { className: 'sources' }, ['Source : ', el('a', { href: p.source }, ['page personnelle de l\'enseignant']), '.'])] : [],
       [el('p', { className: 'mt-4 mb-0' }, [el('a', { className: 'btn btn-outline-primary', href: 'enseignants.html' }, [icone('bi-arrow-left'), ' Tous les enseignants'])])]
     ));
 

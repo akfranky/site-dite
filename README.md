@@ -57,7 +57,7 @@ Repères utiles dans le code :
 - Pas d'emoji : les icônes viennent de Bootstrap Icons (`<i class="bi bi-…" aria-hidden="true"></i>`). La liste des icônes est sur icons.getbootstrap.com.
 - Aucun fichier chargé depuis un autre site (pas de lien vers un CDN, pas de carte intégrée).
 - Rédaction : vouvoiement, phrases courtes, dates en toutes lettres (« 27 novembre 2026 »).
-- N'inventez rien : une information non confirmée reste marquée « à compléter ».
+- N'inventez rien : une information manquante s'affiche par un tiret « — » (classe `a-completer`).
 
 ## 4. Ajouter ou modifier un enseignant
 
@@ -153,8 +153,6 @@ Le menu et le pied de page sont recopiés dans toutes les pages. Deux méthodes 
   ```
   Le script recopie le modèle dans toutes les pages (racine et `pages/`), remplace `{{racine}}` et `{{pages}}` par les bons chemins, et marque la rubrique active grâce à l'attribut `data-page` de la balise `<body>`.
 - **À la main** : faites la même modification dans tous les fichiers HTML, en adaptant les chemins (`../` dans `pages/`), entre les commentaires `<!-- ENTETE -->` et `<!-- /ENTETE -->` (ou `<!-- PIED -->` et `<!-- /PIED -->`).
-
-Pour retirer le bandeau « Version de travail » une fois les contenus validés, supprimez le bloc `<div class="bandeau-travail">…</div>` du modèle d'en-tête, puis synchronisez.
 
 ## 9. Activer le formulaire de contact
 
