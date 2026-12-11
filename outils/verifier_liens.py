@@ -81,12 +81,24 @@ def lire_enseignants(erreurs):
     for d in donnees:
         if d.get("photo") and not (RACINE / "assets/img/enseignants" / d["photo"]).exists():
             erreurs.append(f"assets/data/enseignants.js : photo introuvable '{d['photo']}' ({d.get('id')})")
+    # Traductions anglaises : JSON valide et identifiants presents dans enseignants.js
+    fichier_en = RACINE / "assets" / "data" / "enseignants-en.js"
+    if fichier_en.exists():
+        texte = fichier_en.read_text(encoding="utf-8")
+        debut, fin = texte.find("{"), texte.rfind("}")
+        try:
+            traductions = json.loads(texte[debut:fin + 1])
+        except json.JSONDecodeError as e:
+            erreurs.append(f"assets/data/enseignants-en.js : JSON invalide ({e})")
+        else:
+            for ident in sorted(set(traductions) - set(ids)):
+                erreurs.append(f"assets/data/enseignants-en.js : '{ident}' absent de assets/data/enseignants.js")
     return set(ids)
 
 
 def main():
     afficher_externes = "--externes" in sys.argv
-    pages = sorted(RACINE.glob("*.html")) + sorted((RACINE / "pages").glob("*.html"))
+    pages = sorted(RACINE.glob("*.html")) + sorted((RACINE / "pages").glob("*.html")) + sorted((RACINE / "en").glob("*.html")) + sorted((RACINE / "en" / "pages").glob("*.html"))
     cle = lambda f: f.resolve().relative_to(RACINE).as_posix()
     analyses = {cle(f): analyser(f) for f in pages}
     dossiers = {cle(f): f.parent for f in pages}

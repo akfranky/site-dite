@@ -4,7 +4,7 @@ Usage (depuis le dossier du site) :
     python outils/captures.py                 toutes les pages (et chaque profil d'enseignant)
     python outils/captures.py index.html ...  certaines pages ("pages/profil.html?id=tekouabou" accepte)
 
-Les images sont enregistrees dans docs/captures/<page>-<largeur>.png.
+Les images sont enregistrees dans docs/captures/<page>-<largeur>.png (en-<page>-<largeur>.png pour en/).
 
 Chrome (ou Chromium) est lance sans interface et pilote par le protocole
 DevTools : la largeur est emulee exactement (mode mobile a 390 px), ce que
@@ -135,7 +135,7 @@ def capturer(ws, url, largeur, cible):
 def main():
     chrome = trouver_chrome()
     pages = sys.argv[1:] or [p.relative_to(RACINE).as_posix() for p in
-                             sorted(RACINE.glob("*.html")) + sorted((RACINE / "pages").glob("*.html"))
+                             sorted(RACINE.glob("*.html")) + sorted((RACINE / "pages").glob("*.html")) + sorted((RACINE / "en").glob("*.html")) + sorted((RACINE / "en" / "pages").glob("*.html"))
                              if p.name != "profil.html"]
     if not sys.argv[1:]:
         donnees = (RACINE / "assets/data/enseignants.js").read_text(encoding="utf-8")
@@ -165,7 +165,8 @@ def main():
                 url = (RACINE / chemin).as_uri() + ("?" + requete if requete else "")
                 suffixe = "-" + requete.split("=")[-1] if requete else ""
                 for largeur in LARGEURS:
-                    cible = SORTIE / f"{pathlib.Path(chemin).stem}{suffixe}-{largeur}.png"
+                    prefixe = "en-" if chemin.startswith("en/") else ""
+                    cible = SORTIE / f"{prefixe}{pathlib.Path(chemin).stem}{suffixe}-{largeur}.png"
                     capturer(ws, url, largeur, cible)
                     print(cible.relative_to(RACINE))
         finally:

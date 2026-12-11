@@ -25,7 +25,7 @@ def valider(fichier):
 
 
 def main():
-    pages = [RACINE / p for p in sys.argv[1:]] or (sorted(RACINE.glob("*.html")) + sorted((RACINE / "pages").glob("*.html")))
+    pages = [RACINE / p for p in sys.argv[1:]] or (sorted(RACINE.glob("*.html")) + sorted((RACINE / "pages").glob("*.html")) + sorted((RACINE / "en").glob("*.html")) + sorted((RACINE / "en" / "pages").glob("*.html")))
     total_erreurs = 0
     for page in pages:
         messages = valider(page)

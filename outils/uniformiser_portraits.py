@@ -26,7 +26,7 @@ import sys
 
 import cv2
 import numpy as np
-from PIL import Image, ImageChops, ImageEnhance, ImageFilter, ImageOps
+from PIL import Image, ImageEnhance, ImageFilter, ImageOps
 from rembg import new_session, remove
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -46,8 +46,9 @@ SOURCES = {
 }
 
 L, H = 720, 540
-VISAGE_H = 0.36      # hauteur du visage detecte, en part de la hauteur de l'image
-VISAGE_Y = 0.42      # centre du visage, en part de la hauteur
+ECART_YEUX = 0.155   # distance entre les yeux, en part de la hauteur de l'image
+YEUX_Y = 0.40        # hauteur des yeux, en part de la hauteur
+MODELE_VISAGE = os.path.join(RACINE, "outils", "portraits-sources", "face_detection_yunet_2023mar.onnx")
 SABLE_CLAIR = (251, 248, 243)
 SABLE_FONCE = (232, 220, 204)
 MAX_KO = 100
@@ -63,20 +64,17 @@ def fond():
 
 
 def visage(im):
-    """Plus grand visage de face (x, y, w, h) ou None."""
-    gris = cv2.cvtColor(np.array(im), cv2.COLOR_RGB2GRAY)
-    echelle = 1000 / max(gris.shape)
+    """Yeux du visage le plus grand : ((xg, yg), (xd, yd)) ou None (detecteur YuNet d'OpenCV)."""
+    a = cv2.cvtColor(np.array(im), cv2.COLOR_RGB2BGR)
+    echelle = min(1.0, 1200 / max(a.shape[:2]))
     if echelle < 1:
-        gris = cv2.resize(gris, None, fx=echelle, fy=echelle, interpolation=cv2.INTER_AREA)
-    else:
-        echelle = 1
-    gris = cv2.equalizeHist(gris)
-    casc = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
-    v = casc.detectMultiScale(gris, scaleFactor=1.08, minNeighbors=6, minSize=(40, 40))
-    if len(v) == 0:
+        a = cv2.resize(a, None, fx=echelle, fy=echelle, interpolation=cv2.INTER_AREA)
+    det = cv2.FaceDetectorYN.create(MODELE_VISAGE, "", (a.shape[1], a.shape[0]), 0.7)
+    _, v = det.detect(a)
+    if v is None or len(v) == 0:
         return None
-    x, y, w, h = max(v, key=lambda r: r[2] * r[3])
-    return tuple(int(round(c / echelle)) for c in (x, y, w, h))
+    f = max(v, key=lambda r: r[2] * r[3])
+    return (f[4] / echelle, f[5] / echelle), (f[6] / echelle, f[7] / echelle)
 
 
 def couleurs(rgb, masque):
@@ -102,20 +100,21 @@ def traiter(ident, conf, session):
     if max(im.size) > 2400:                             # inutile de detourer en 5000 px
         im.thumbnail((2400, 2400), Image.LANCZOS)
 
-    v = visage(im)
-    if v is None:
-        print(f"{ident} : aucun visage detecte, cadrage sur la silhouette")
-
+    yeux = visage(im)
     rgba = remove(im, session=session, post_process_mask=True)
     alpha = rgba.getchannel("A")
-    if v is None:
+    if yeux is None:
+        print(f"{ident} : aucun visage detecte, cadrage sur la silhouette")
         x0, y0, x1, y1 = alpha.getbbox()
-        v = (x0 + (x1 - x0) // 3, y0, (x1 - x0) // 3, (x1 - x0) // 3)
-    fx, fy, fw, fh = v
+        lg = (x1 - x0) * 0.12
+        yeux = ((x0 + x1) / 2 - lg / 2, y0 + lg * 2.2), ((x0 + x1) / 2 + lg / 2, y0 + lg * 2.2)
+    (xg, yg), (xd, yd) = yeux
+    ecart = float(np.hypot(xd - xg, yd - yg))
+    cx, cy = (xg + xd) / 2, (yg + yd) / 2
 
     rgb = couleurs(rgba.convert("RGB"), alpha)
 
-    k = VISAGE_H * conf.get("zoom", 1.0) * H / fh
+    k = ECART_YEUX * conf.get("zoom", 1.0) * H / ecart
     nl, nh = round(im.width * k), round(im.height * k)
     rgb = rgb.resize((nl, nh), Image.LANCZOS)
     alpha = alpha.resize((nl, nh), Image.LANCZOS)
@@ -124,13 +123,23 @@ def traiter(ident, conf, session):
     else:
         rgb = rgb.filter(ImageFilter.UnsharpMask(radius=1.0, percent=45, threshold=3))
 
-    ox = round(L / 2 - (fx + fw / 2) * k)
-    oy = round(H * (VISAGE_Y + conf.get("dy", 0)) - (fy + fh / 2) * k)
+    ox = round(L / 2 - cx * k + conf.get("dx", 0) * L)
+    oy = round(H * (YEUX_Y + conf.get("dy", 0)) - cy * k)
 
-    # Si la personne s'arrete avant le bas du cadre, on prolonge le buste vers le bas
-    bas = alpha.getbbox()[3] + oy
-    if bas < H:
-        oy += H - bas
+    # La ou la photo d'origine coupe la personne (bas, cotes, ou bas du buste plus haut que
+    # le cadre), on la fait disparaitre en fondu plutot que de laisser un bord net
+    am = np.asarray(alpha).astype(np.float32)
+    hf = round(0.14 * H)
+    n = np.ones_like(am)
+    lig, col = np.arange(nh)[:, None], np.arange(nl)[None, :]
+    bas = alpha.getbbox()[3]
+    if bas + oy < H or (am[-2:, :] > 128).mean() > 0.02:
+        n *= np.clip((bas - lig) / hf, 0, 1)
+    if (am[:, :2] > 128).mean() > 0.02 and ox > -hf:
+        n *= np.clip(col / hf, 0, 1)
+    if (am[:, -2:] > 128).mean() > 0.02 and ox + nl < L + hf:
+        n *= np.clip((nl - 1 - col) / hf, 0, 1)
+    alpha = Image.fromarray((am * n).astype(np.uint8), "L")
 
     toile = fond()
     calque_a = Image.new("L", (L, H), 0)
@@ -139,7 +148,9 @@ def traiter(ident, conf, session):
     calque.paste(rgb, (ox, oy))
 
     ombre = calque_a.filter(ImageFilter.GaussianBlur(14)).point(lambda p: p * 0.22)
-    ombre = ImageChops.offset(ombre, 6, 8)
+    decale = Image.new("L", (L, H), 0)
+    decale.paste(ombre, (6, 8))
+    ombre = decale
     toile = Image.composite(Image.new("RGB", (L, H), (120, 95, 75)), toile, ombre)
     calque_a = calque_a.filter(ImageFilter.GaussianBlur(0.6))   # bords adoucis
     toile = Image.composite(calque, toile, calque_a)

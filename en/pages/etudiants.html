@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student area | DITE, ENS Yaoundé</title>
+  <meta name="description" content="Student area of the DITE at ENS Yaoundé: timetables by level, academic calendar, learning resources, teaching practice and documents to download.">
+  <meta name="theme-color" content="#1E1A17">
+  <link rel="icon" href="../../assets/img/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/img/logo/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../lib/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../lib/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body data-page="etudiants">
+<!-- ENTETE -->
+<a class="visually-hidden-focusable lien-evitement" href="#contenu">Skip to content</a>
+<header class="site-nav navbar navbar-expand-xl sticky-top" data-bs-theme="dark">
+  <nav class="container" aria-label="Main menu">
+    <a class="navbar-brand" href="../index.html">
+      <span class="brand-logo"><img src="../../assets/img/logo/ens-embleme.webp" width="27" height="40" alt=""></span>
+      <span class="brand-texte">
+        <span class="brand-nom">Department of Computer Science and Educational Technologies</span>
+        <span class="brand-ecole">Higher Teacher Training College (ENS) Yaoundé</span>
+      </span>
+    </a>
+    <div class="langues" role="group" aria-label="Langue du site / Site language">
+      <i class="bi bi-globe2" aria-hidden="true"></i>
+      <a class="langue" href="../../pages/etudiants.html" hreflang="fr" lang="fr" data-traduction><span aria-hidden="true">FR</span><span class="visually-hidden">Français</span></a>
+      <span class="langue active" lang="en" aria-current="true"><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></span>
+    </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Open or close the menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu-principal">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l8 5H4z"/></svg>The Department</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="departement.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>About</a></li>
+            <li><a class="dropdown-item" href="enseignants.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Faculty</a></li>
+            <li><a class="dropdown-item" href="recherche.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2z"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></svg>Research</a></li>
+            <li><a class="dropdown-item" href="projets.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2z"/><path d="M8 10v4"/><path d="M12 10v2"/><path d="M16 10v6"/></svg>Projects</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle active" type="button" data-bs-toggle="dropdown" aria-expanded="false"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>Programmes</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="parcours.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg>Pathways and admission</a></li>
+            <li><a class="dropdown-item" href="cursus.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>Curriculum and levels</a></li>
+            <li><a class="dropdown-item active" aria-current="page" href="etudiants.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>Student area</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="actualites.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8z"/></svg>News</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<!-- /ENTETE -->
+
+<main id="contenu" tabindex="-1">
+  <div class="page-header">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Student area</li>
+        </ol>
+      </nav>
+      <h1>Student area</h1>
+      <p class="lead">Timetables, calendar, resources and documents</p>
+    </div>
+  </div>
+
+  <section id="emplois-du-temps" class="section" aria-labelledby="titre-edt">
+    <div class="container">
+      <div class="alert alert-warning d-flex gap-3 align-items-start" role="note">
+        <i class="bi bi-megaphone-fill fs-5" aria-hidden="true"></i>
+        <p class="mb-0"><span class="badge-exemple me-1">Sample announcement</span> The second-semester timetable is available. Open the tab for your level.</p>
+      </div>
+
+      <h2 id="titre-edt" class="titre-section mt-4">Timetables</h2>
+      <ul class="nav nav-tabs" id="onglets-niveaux" role="tablist">
+        <li class="nav-item" role="presentation"><button class="nav-link active" id="onglet-n1" data-bs-toggle="tab" data-bs-target="#edt-n1" type="button" role="tab" aria-controls="edt-n1" aria-selected="true">Level 1</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" id="onglet-n2" data-bs-toggle="tab" data-bs-target="#edt-n2" type="button" role="tab" aria-controls="edt-n2" aria-selected="false">Level 2</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" id="onglet-n3" data-bs-toggle="tab" data-bs-target="#edt-n3" type="button" role="tab" aria-controls="edt-n3" aria-selected="false">Level 3</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" id="onglet-n4" data-bs-toggle="tab" data-bs-target="#edt-n4" type="button" role="tab" aria-controls="edt-n4" aria-selected="false">Level 4</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" id="onglet-n5" data-bs-toggle="tab" data-bs-target="#edt-n5" type="button" role="tab" aria-controls="edt-n5" aria-selected="false">Level 5</button></li>
+      </ul>
+      <div class="tab-content border border-top-0 rounded-bottom p-4">
+        <div class="tab-pane fade show active" id="edt-n1" role="tabpanel" aria-labelledby="onglet-n1" tabindex="0">
+          <h3 class="h5">Level 1 · first cycle</h3>
+          <p class="mb-1">Timetable: <span class="a-completer">—</span></p>
+          <p class="text-secondary small mb-0">Last updated: <span class="a-completer">—</span></p>
+        </div>
+        <div class="tab-pane fade" id="edt-n2" role="tabpanel" aria-labelledby="onglet-n2" tabindex="0">
+          <h3 class="h5">Level 2 · first cycle</h3>
+          <p class="mb-1">Timetable: <span class="a-completer">—</span></p>
+          <p class="text-secondary small mb-0">Last updated: <span class="a-completer">—</span></p>
+        </div>
+        <div class="tab-pane fade" id="edt-n3" role="tabpanel" aria-labelledby="onglet-n3" tabindex="0">
+          <h3 class="h5">Level 3 · first cycle</h3>
+          <p class="mb-1">Timetable: <span class="a-completer">—</span></p>
+          <p class="text-secondary small mb-0">Last updated: <span class="a-completer">—</span></p>
+        </div>
+        <div class="tab-pane fade" id="edt-n4" role="tabpanel" aria-labelledby="onglet-n4" tabindex="0">
+          <h3 class="h5">Level 4 · second cycle</h3>
+          <p class="mb-1">Timetable: <span class="a-completer">—</span></p>
+          <p class="text-secondary small mb-0">Last updated: <span class="a-completer">—</span></p>
+        </div>
+        <div class="tab-pane fade" id="edt-n5" role="tabpanel" aria-labelledby="onglet-n5" tabindex="0">
+          <h3 class="h5">Level 5 · second cycle</h3>
+          <p class="mb-1">Timetable: <span class="a-completer">—</span></p>
+          <p class="text-secondary small mb-0">Last updated: <span class="a-completer">—</span></p>
+        </div>
+      </div>
+      <p class="legende-tableau">Each timetable will be provided as a PDF, with its last update date.</p>
+    </div>
+  </section>
+
+  <section id="calendrier" class="section section-alt" aria-labelledby="titre-calendrier">
+    <div class="container">
+      <h2 id="titre-calendrier" class="titre-section">Academic calendar</h2>
+      <div class="table-responsive">
+        <table class="table table-dite table-striped table-cartes align-middle">
+          <caption class="visually-hidden">Key dates of the academic year</caption>
+          <thead><tr><th scope="col">Period</th><th scope="col">Dates</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Start of the academic year</th><td class="a-completer">—</td></tr>
+            <tr><th scope="row">First-semester examinations</th><td class="a-completer">—</td></tr>
+            <tr><th scope="row">Second-semester examinations</th><td class="a-completer">—</td></tr>
+            <tr><th scope="row">Teaching practice</th><td class="a-completer">—</td></tr>
+            <tr><th scope="row">Dissertation defences</th><td class="a-completer">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Resources, teaching practice and documents">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-6">
+          <h2 id="ressources" class="titre-section">Learning resources</h2>
+          <p>This section will gather the materials and useful links provided by the teaching staff.</p>
+          <p class="a-completer">—</p>
+
+          <h2 id="stages" class="titre-section mt-5">Teaching practice</h2>
+          <p>The organisation of teaching practice in schools is described on the <a href="cursus.html#stages">Curriculum and levels</a> page. Placements and notices will be published here.</p>
+        </div>
+        <div class="col-lg-6">
+          <h2 id="documents" class="titre-section">Documents to download</h2>
+          <ul class="list-group liste-documents">
+            <li class="list-group-item">
+              <i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>
+              <div><span class="fw-semibold">Academic calendar</span><div class="meta">PDF · <span class="a-completer">—</span></div></div>
+            </li>
+            <li class="list-group-item">
+              <i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>
+              <div><span class="fw-semibold">Course unit programme</span><div class="meta">PDF · <span class="a-completer">—</span></div></div>
+            </li>
+            <li class="list-group-item">
+              <i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>
+              <div><span class="fw-semibold">Timetables for levels 1 to 5</span><div class="meta">PDF · <span class="a-completer">—</span></div></div>
+            </li>
+            <li class="list-group-item">
+              <i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>
+              <div><span class="fw-semibold">Other documents provided by the department</span><div class="meta">PDF · <span class="a-completer">—</span></div></div>
+            </li>
+          </ul>
+          <p class="legende-tableau">Each document will state its format and size, for example “PDF, 240 KB”. Documents are in French.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- PIED -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="footer-marque">
+          <img src="../../assets/img/logo/ens-embleme-blanc.webp" width="32" height="48" alt="" loading="lazy">
+          <p class="footer-titre mb-0">DITE · ENS Yaoundé</p>
+        </div>
+        <p>Department of Computer Science and Educational Technologies, Higher Teacher Training College (École Normale Supérieure) Yaoundé, University of Yaoundé I.</p>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <h2 class="footer-titre">Quick links</h2>
+        <ul class="list-unstyled footer-liens">
+          <li><a href="parcours.html">Pathways and admission</a></li>
+          <li><a href="cursus.html">Curriculum and levels</a></li>
+          <li><a href="enseignants.html">Faculty</a></li>
+          <li><a href="recherche.html">Research</a></li>
+          <li><a href="etudiants.html">Student area</a></li>
+          <li><a href="actualites.html">News</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <h2 class="footer-titre">Contact</h2>
+        <ul class="list-unstyled footer-contact">
+          <li><i class="bi bi-telephone" aria-hidden="true"></i><span>ENS switchboard: <a href="tel:+237222231215">+237 222 231 215</a></span></li>
+          <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:direction@ens.cm">direction@ens.cm</a></li>
+          <li><i class="bi bi-geo-alt" aria-hidden="true"></i><span>PO Box 47 Yaoundé, Cameroon</span></li>
+          <li><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><a href="https://www.ens-yde.cm/">ENS Yaoundé website</a></li>
+          <li><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><a href="https://uy1.uninet.cm/">University of Yaoundé I</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bas d-flex flex-wrap justify-content-between gap-2">
+      <p class="mb-0">© 2026 DITE, ENS Yaoundé</p>
+      <p class="mb-0"><a href="contact.html">Contact</a> · <a href="#contenu">Back to top</a></p>
+    </div>
+  </div>
+</footer>
+<script src="../../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/main.js"></script>
+<!-- /PIED -->
+</body>
+</html>

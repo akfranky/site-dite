@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Department of Computer Science and Educational Technologies, ENS Yaoundé</title>
+  <meta name="description" content="The DITE at the Higher Teacher Training College (ENS) Yaoundé trains computer science teachers and educational technology specialists: entrance examination, curriculum, faculty, news.">
+  <meta name="theme-color" content="#1E1A17">
+  <link rel="icon" href="../assets/img/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/img/logo/apple-touch-icon.png">
+  <link rel="stylesheet" href="../lib/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../lib/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="index">
+<!-- ENTETE -->
+<a class="visually-hidden-focusable lien-evitement" href="#contenu">Skip to content</a>
+<header class="site-nav navbar navbar-expand-xl sticky-top" data-bs-theme="dark">
+  <nav class="container" aria-label="Main menu">
+    <a class="navbar-brand" href="index.html">
+      <span class="brand-logo"><img src="../assets/img/logo/ens-embleme.webp" width="27" height="40" alt=""></span>
+      <span class="brand-texte">
+        <span class="brand-nom">Department of Computer Science and Educational Technologies</span>
+        <span class="brand-ecole">Higher Teacher Training College (ENS) Yaoundé</span>
+      </span>
+    </a>
+    <div class="langues" role="group" aria-label="Langue du site / Site language">
+      <i class="bi bi-globe2" aria-hidden="true"></i>
+      <a class="langue" href="../index.html" hreflang="fr" lang="fr" data-traduction><span aria-hidden="true">FR</span><span class="visually-hidden">Français</span></a>
+      <span class="langue active" lang="en" aria-current="true"><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></span>
+    </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Open or close the menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu-principal">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l8 5H4z"/></svg>The Department</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="pages/departement.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>About</a></li>
+            <li><a class="dropdown-item" href="pages/enseignants.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Faculty</a></li>
+            <li><a class="dropdown-item" href="pages/recherche.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2z"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></svg>Research</a></li>
+            <li><a class="dropdown-item" href="pages/projets.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2z"/><path d="M8 10v4"/><path d="M12 10v2"/><path d="M16 10v6"/></svg>Projects</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>Programmes</button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="pages/parcours.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg>Pathways and admission</a></li>
+            <li><a class="dropdown-item" href="pages/cursus.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>Curriculum and levels</a></li>
+            <li><a class="dropdown-item" href="pages/etudiants.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>Student area</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="pages/actualites.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8z"/></svg>News</a></li>
+        <li class="nav-item"><a class="nav-link" href="pages/contact.html"><svg class="nav-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<!-- /ENTETE -->
+
+<main id="contenu" tabindex="-1">
+  <section class="hero hero-carrousel" aria-labelledby="titre-accueil">
+    <div id="carrousel-accueil" class="carousel slide carousel-fade hero-fond" data-bs-ride="carousel" data-bs-interval="6000" data-bs-pause="false" aria-hidden="true">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="../assets/img/pages/banniere/banniere-1.webp" width="1280" height="960" alt="" fetchpriority="high">
+        </div>
+        <div class="carousel-item">
+          <img src="../assets/img/pages/banniere/banniere-2.webp" width="1280" height="960" alt="" fetchpriority="low">
+        </div>
+        <div class="carousel-item">
+          <img src="../assets/img/pages/banniere/banniere-3.webp" width="1280" height="960" alt="" fetchpriority="low">
+        </div>
+        <div class="carousel-item">
+          <img src="../assets/img/pages/banniere/banniere-4.webp" width="1280" height="960" alt="" fetchpriority="low">
+        </div>
+        <div class="carousel-item">
+          <img src="../assets/img/pages/banniere/banniere-5.webp" width="1280" height="960" alt="" fetchpriority="low">
+        </div>
+        <div class="carousel-item">
+          <img src="../assets/img/pages/banniere/banniere-6.webp" width="1280" height="960" alt="" fetchpriority="low">
+        </div>
+      </div>
+    </div>
+    <div class="container position-relative">
+      <div class="row">
+        <div class="col-lg-9 col-xl-8">
+          <p class="surtitre">Department of Computer Science and Educational Technologies</p>
+          <h1 id="titre-accueil">Training computer science teachers and educational technology specialists</h1>
+          <p class="lead my-4">Since 2007, the department has trained teachers able to teach computer science in secondary schools and to lead the integration of digital technology into the education system.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-accent btn-lg" href="pages/parcours.html">Pathways and admission</a>
+            <a class="btn btn-outline-light btn-lg" href="pages/enseignants.html">Our faculty</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="btn-pause-carrousel" aria-pressed="false" data-carrousel="#carrousel-accueil">
+      <i class="bi bi-pause-fill" aria-hidden="true"></i><span class="visually-hidden">Pause the image slideshow</span>
+    </button>
+  </section>
+
+  <div class="container pt-4">
+    <div class="alert alert-warning d-flex gap-3 align-items-start mb-0" role="note">
+      <i class="bi bi-exclamation-triangle-fill fs-4" aria-hidden="true"></i>
+      <p class="mb-0"><strong>Auditing students:</strong> the recruitment of new auditing students (<i lang="fr">auditeurs libres</i>) is suspended from the 2026-2027 academic year. <a class="alert-link" href="pages/parcours.html#auditeurs-libres">Learn more</a></p>
+    </div>
+  </div>
+
+  <section class="section" aria-labelledby="titre-acces">
+    <div class="container">
+      <h2 id="titre-acces" class="titre-section">Quick access</h2>
+      <div class="row g-3 g-lg-4">
+        <div class="col-sm-6 col-lg-3">
+          <div class="card card-lien h-100">
+            <div class="card-body p-4">
+              <span class="icone-carre mb-3"><i class="bi bi-pencil-square" aria-hidden="true"></i></span>
+              <h3 class="h5"><a class="stretched-link" href="pages/parcours.html#concours">Entrance examination</a></h3>
+              <p class="text-secondary mb-0">Requirements, papers and online registration.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card card-lien h-100">
+            <div class="card-body p-4">
+              <span class="icone-carre mb-3"><i class="bi bi-person-badge" aria-hidden="true"></i></span>
+              <h3 class="h5"><a class="stretched-link" href="pages/parcours.html#auditeurs-libres">Auditing students</a></h3>
+              <p class="text-secondary mb-0">Status, fees and information for auditing students in training.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card card-lien h-100">
+            <div class="card-body p-4">
+              <span class="icone-carre mb-3"><i class="bi bi-diagram-3" aria-hidden="true"></i></span>
+              <h3 class="h5"><a class="stretched-link" href="pages/cursus.html">Curriculum and levels</a></h3>
+              <p class="text-secondary mb-0">Two cycles, five levels and their course units.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card card-lien h-100">
+            <div class="card-body p-4">
+              <span class="icone-carre mb-3"><i class="bi bi-calendar-week" aria-hidden="true"></i></span>
+              <h3 class="h5"><a class="stretched-link" href="pages/etudiants.html#emplois-du-temps">Timetables</a></h3>
+              <p class="text-secondary mb-0">Check the timetable for your level.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="titre-bref">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-5">
+          <h2 id="titre-bref" class="titre-section">The department at a glance</h2>
+          <p>The DITE trains specialists in digital learning systems and education management. Its graduates teach computer science and ICT, lead projects integrating ICT in education and manage education information systems.</p>
+          <a class="btn btn-primary mt-2" href="pages/departement.html">Discover the department</a>
+        </div>
+        <div class="col-lg-7">
+          <ul class="row g-3 list-unstyled mb-0">
+            <li class="col-6 col-md-3"><div class="chiffre-cle"><span class="valeur">2007</span><span class="libelle">year founded</span></div></li>
+            <li class="col-6 col-md-3"><div class="chiffre-cle"><span class="valeur">2</span><span class="libelle">training cycles</span></div></li>
+            <li class="col-6 col-md-3"><div class="chiffre-cle"><span class="valeur">5</span><span class="libelle">levels of study</span></div></li>
+            <li class="col-6 col-md-3"><div class="chiffre-cle"><span class="valeur">DIPES</span><span class="libelle">I and II</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="titre-formations">
+    <div class="container">
+      <h2 id="titre-formations" class="titre-section">Our programmes</h2>
+      <div class="row g-3 g-lg-4">
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body p-4">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                <h3 class="mb-0">First cycle</h3>
+                <span class="badge-categorie">3 years · DIPES I</span>
+              </div>
+              <p class="text-secondary">For holders of a science baccalaureate who pass the entrance examination. Levels 1 to 3.</p>
+              <a class="lien-fleche" href="pages/cursus.html#premier-cycle">See the first-cycle programme <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body p-4">
+              <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                <h3 class="mb-0">Second cycle</h3>
+                <span class="badge-categorie">2 years · DIPES II</span>
+              </div>
+              <p class="text-secondary">For holders of a bachelor's degree who pass the entrance examination. Levels 4 and 5.</p>
+              <a class="lien-fleche" href="pages/cursus.html#second-cycle">See the second-cycle programme <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="titre-actus">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2">
+        <h2 id="titre-actus" class="titre-section">Latest news</h2>
+        <a class="lien-fleche" href="pages/actualites.html">All news <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+      </div>
+      <div class="row g-3 g-lg-4">
+        <div class="col-md-6 col-lg-4">
+          <article class="card carte-actu card-lien h-100">
+            <div class="emplacement-image" aria-hidden="true"><i class="bi bi-person-badge"></i></div>
+            <div class="card-body p-4">
+              <div class="d-flex flex-wrap gap-2 align-items-center mb-2">
+                <span class="badge-categorie">Auditing students</span>
+                <span class="badge-nouveau">New</span>
+                <time class="date ms-auto" datetime="2026-01-22">22 January 2026</time>
+              </div>
+              <h3 class="card-title"><a class="stretched-link" href="pages/actualite.html">Recruitment of auditing students suspended</a></h3>
+              <p class="text-secondary mb-0">From the 2026-2027 academic year, the ENS no longer recruits new auditing students.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card carte-actu card-lien h-100">
+            <img class="card-img-top vignette-actu" src="../assets/img/actualites/arrete-2026-vignette.webp" width="640" height="360" loading="lazy"
+                 alt="Header of ministerial order No. 26/00038/MINESUP of 13 January 2026">
+            <div class="card-body p-4">
+              <div class="d-flex flex-wrap gap-2 align-items-center mb-2">
+                <span class="badge-categorie">Entrance exam</span>
+                <time class="date ms-auto" datetime="2026-01-13">13 January 2026</time>
+              </div>
+              <h3 class="card-title"><a class="stretched-link" href="pages/actualite-concours-2026.html">2025-2026 entrance examination: the orders are published</a></h3>
+              <p class="text-secondary mb-0">Mathematics-Computer Science stream: 60 places in the first cycle, 40 in the second. Requirements, application file and dates.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card carte-actu card-lien h-100">
+            <div class="emplacement-image" aria-hidden="true"><i class="bi bi-cash-coin"></i></div>
+            <div class="card-body p-4">
+              <div class="d-flex flex-wrap gap-2 align-items-center mb-2">
+                <span class="badge-categorie">Auditing students</span>
+                <time class="date ms-auto" datetime="2024-09-04">4 September 2024</time>
+              </div>
+              <h3 class="card-title"><a class="stretched-link" href="pages/parcours.html#auditeurs-libres">Tuition fees for auditing students</a></h3>
+              <p class="text-secondary mb-0">The Board of Directors sets the fees at 250,000 FCFA per academic year, plus a 20,000 FCFA application fee.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- PIED -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="footer-marque">
+          <img src="../assets/img/logo/ens-embleme-blanc.webp" width="32" height="48" alt="" loading="lazy">
+          <p class="footer-titre mb-0">DITE · ENS Yaoundé</p>
+        </div>
+        <p>Department of Computer Science and Educational Technologies, Higher Teacher Training College (École Normale Supérieure) Yaoundé, University of Yaoundé I.</p>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <h2 class="footer-titre">Quick links</h2>
+        <ul class="list-unstyled footer-liens">
+          <li><a href="pages/parcours.html">Pathways and admission</a></li>
+          <li><a href="pages/cursus.html">Curriculum and levels</a></li>
+          <li><a href="pages/enseignants.html">Faculty</a></li>
+          <li><a href="pages/recherche.html">Research</a></li>
+          <li><a href="pages/etudiants.html">Student area</a></li>
+          <li><a href="pages/actualites.html">News</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <h2 class="footer-titre">Contact</h2>
+        <ul class="list-unstyled footer-contact">
+          <li><i class="bi bi-telephone" aria-hidden="true"></i><span>ENS switchboard: <a href="tel:+237222231215">+237 222 231 215</a></span></li>
+          <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:direction@ens.cm">direction@ens.cm</a></li>
+          <li><i class="bi bi-geo-alt" aria-hidden="true"></i><span>PO Box 47 Yaoundé, Cameroon</span></li>
+          <li><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><a href="https://www.ens-yde.cm/">ENS Yaoundé website</a></li>
+          <li><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><a href="https://uy1.uninet.cm/">University of Yaoundé I</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bas d-flex flex-wrap justify-content-between gap-2">
+      <p class="mb-0">© 2026 DITE, ENS Yaoundé</p>
+      <p class="mb-0"><a href="pages/contact.html">Contact</a> · <a href="#contenu">Back to top</a></p>
+    </div>
+  </div>
+</footer>
+<script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/main.js"></script>
+<!-- /PIED -->
+</body>
+</html>

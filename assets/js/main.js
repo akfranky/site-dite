@@ -4,10 +4,13 @@
  * 1. Filtres par categorie (enseignants, actualites)
  * 2. Libelles des tableaux sur mobile
  * 3. Formulaires : validation Bootstrap et blocage de l'envoi des formulaires de demonstration
+ * 4. Carrousel de la banniere d'accueil
+ * 5. Selecteur de langue FR / EN
  */
 document.addEventListener('DOMContentLoaded', function () {
   'use strict';
   /* Execute apres les scripts de page (par exemple enseignants.js, qui construit les cartes). */
+  var ANGLAIS = (document.documentElement.lang || '').slice(0, 2) === 'en';
 
   /* 1. Filtres ------------------------------------------------------------
    * Groupe de boutons : <div data-filtre-groupe="id-de-la-liste">
@@ -108,7 +111,11 @@ document.addEventListener('DOMContentLoaded', function () {
       if (enPause) { carrousel.pause(); } else { carrousel.cycle(); }
       bouton.setAttribute('aria-pressed', enPause ? 'true' : 'false');
       icone.className = 'bi ' + (enPause ? 'bi-play-fill' : 'bi-pause-fill');
-      texte.textContent = enPause ? 'Reprendre le défilement des images' : 'Mettre en pause le défilement des images';
+      if (ANGLAIS) {
+        texte.textContent = enPause ? 'Resume the image slideshow' : 'Pause the image slideshow';
+      } else {
+        texte.textContent = enPause ? 'Reprendre le défilement des images' : 'Mettre en pause le défilement des images';
+      }
     }
     bouton.addEventListener('click', function () {
       etat(bouton.getAttribute('aria-pressed') !== 'true');
@@ -116,5 +123,18 @@ document.addEventListener('DOMContentLoaded', function () {
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       etat(true);
     }
+  });
+
+  /* 5. Selecteur de langue ------------------------------------------------
+   * Le lien [data-traduction] vise la meme page dans l'autre langue (ecrit par
+   * outils/synchroniser_gabarit.py). On y ajoute les parametres et l'ancre de
+   * l'adresse courante : profil.html?id=kabo reste sur le meme profil,
+   * parcours.html#faq reste sur la meme section.
+   */
+  document.querySelectorAll('a[data-traduction]').forEach(function (lien) {
+    lien.addEventListener('click', function () {
+      var base = lien.getAttribute('href').split(/[?#]/)[0];
+      lien.setAttribute('href', base + window.location.search + window.location.hash);
+    });
   });
 });

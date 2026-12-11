@@ -143,7 +143,7 @@ window.DITE_ENSEIGNANTS =
     "grade_detail": "Maître de conférences",
     "fonction": "",
     "depuis": "",
-    "photo": "ngoumou.png",
+    "photo": "ngoumou.webp",
     "photo_alt": "Portrait de Amougou Ngoumou",
     "domaines": [
       "tice",

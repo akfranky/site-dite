@@ -3,7 +3,7 @@
 Usage (depuis le dossier du site) : python outils/audit.py
 
 Controles, page par page :
-- lang="fr", <title>, meta description, un seul <h1>, hierarchie de titres sans saut,
+- lang="fr" (lang="en" dans en/), <title>, meta description, un seul <h1>, hierarchie de titres sans saut,
   lien d'evitement, fil d'Ariane (sauf accueil) ;
 - chaque <img> : alt present, width et height presents, format WebP (ou SVG pour les icones),
   poids < 150 Ko (< 100 Ko pour les portraits), loading="lazy" conseille hors premier ecran ;
@@ -101,7 +101,7 @@ class Page(HTMLParser):
                 self.ressources.append(a["src"])
         elif tag == "a" and a.get("href") == "#contenu" and "lien-evitement" in a.get("class", ""):
             self.liens_evitement = True
-        elif tag == "nav" and a.get("aria-label") == "Fil d'Ariane":
+        elif tag == "nav" and a.get("aria-label") in ("Fil d'Ariane", "Breadcrumb"):
             self.fil = True
 
     def handle_endtag(self, tag):
@@ -124,15 +124,16 @@ def main():
     css_communs = ["lib/bootstrap/css/bootstrap.min.css", "lib/bootstrap-icons/bootstrap-icons.min.css",
                    "assets/css/style.css", "lib/bootstrap-icons/fonts/bootstrap-icons.woff2"]
     polices = [str(p.relative_to(RACINE)).replace("\\", "/") for p in (RACINE / "assets/fonts").glob("*.woff2")]
-    for fichier in sorted(RACINE.glob("*.html")) + sorted((RACINE / "pages").glob("*.html")):
+    for fichier in sorted(RACINE.glob("*.html")) + sorted((RACINE / "pages").glob("*.html")) + sorted((RACINE / "en").glob("*.html")) + sorted((RACINE / "en" / "pages").glob("*.html")):
         base = fichier.parent
         texte = fichier.read_text(encoding="utf-8")
         p = Page()
         p.feed(texte)
         nom = fichier.relative_to(RACINE).as_posix()
         pb = []
-        if p.lang != "fr":
-            pb.append("lang absent ou different de fr")
+        attendue = "en" if nom.startswith("en/") else "fr"
+        if p.lang != attendue:
+            pb.append(f"lang absent ou different de {attendue}")
         if not p.titre.strip():
             pb.append("title vide")
         if not p.description:
@@ -145,7 +146,7 @@ def main():
                 break
         if not p.liens_evitement:
             pb.append("lien d'evitement absent")
-        if nom != "index.html" and not p.fil:
+        if nom not in ("index.html", "en/index.html") and not p.fil:
             pb.append("fil d'Ariane absent")
         for a, ligne in p.imgs:
             src = a.get("src", "")

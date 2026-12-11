@@ -384,6 +384,52 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .site-nav .navbar-toggler { border-color: rgba(255, 255, 255, .35); }
 
+/* Selecteur de langue FR / EN : pastille a deux segments, langue courante en ocre.
+ * Petits ecrans : seule la langue cible reste visible, a cote du bouton du menu. */
+.langues {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid rgba(255, 255, 255, .28);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .06);
+  font-family: var(--dite-titres);
+  font-weight: 600;
+  font-size: .78rem;
+  letter-spacing: .05em;
+  line-height: 1;
+}
+.langues > .bi { color: var(--dite-ocre); font-size: .95rem; margin: 0 .2rem 0 .45rem; }
+.langue {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.35rem;
+  min-height: 1.9rem;
+  padding: 0 .6rem;
+  border-radius: 999px;
+  color: rgba(255, 255, 255, .85);
+  text-decoration: none;
+  transition: background-color .2s ease, color .2s ease, transform .2s ease;
+}
+a.langue:hover { background: rgba(255, 255, 255, .14); color: #fff; }
+a.langue:active { transform: scale(.94); }
+.langue.active { background: var(--dite-ocre); color: var(--dite-ebene); }
+.site-nav .langues { margin-left: auto; margin-right: .5rem; }
+.site-nav .navbar-brand { max-width: calc(100% - 9rem); }
+@media (max-width: 1199.98px) {
+  .langues .langue.active { display: none; }
+}
+@media (max-width: 575.98px) {
+  .langues > .bi { display: none; }
+  .site-nav .navbar-brand { max-width: calc(100% - 7rem); gap: .6rem; }
+}
+@media (min-width: 1200px) {
+  .site-nav .navbar-brand { max-width: none; }
+  .site-nav .langues { order: 3; margin: 0 0 0 1rem; }
+}
+
 /* Fond commun du bandeau d'accueil et des bandeaux de titre */
 .hero,
 .page-header {

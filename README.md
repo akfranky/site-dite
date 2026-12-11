@@ -155,6 +155,16 @@ Le menu et le pied de page sont recopiés dans toutes les pages. Deux méthodes 
   Le script recopie le modèle dans toutes les pages (racine et `pages/`), remplace `{{racine}}` et `{{pages}}` par les bons chemins, et marque la rubrique active grâce à l'attribut `data-page` de la balise `<body>`.
 - **À la main** : faites la même modification dans tous les fichiers HTML, en adaptant les chemins (`../` dans `pages/`), entre les commentaires `<!-- ENTETE -->` et `<!-- /ENTETE -->` (ou `<!-- PIED -->` et `<!-- /PIED -->`).
 
+## 8 bis. Version anglaise (FR / EN)
+
+Le site existe en français (racine et `pages/`) et en anglais (`en/index.html` et `en/pages/`). Chaque page anglaise porte **le même nom de fichier** que la page française : `pages/cursus.html` ↔ `en/pages/cursus.html`.
+
+- **Bouton de langue** : la pastille FR | EN du menu renvoie vers la même page dans l'autre langue, en gardant l'adresse du profil (`profil.html?id=…`) et la section (`#faq`). Il est écrit dans les gabarits `outils/gabarit/entete.html` (français) et `outils/gabarit/en/entete.html` (anglais) ; `synchroniser_gabarit.py` calcule le lien.
+- **Modifier un texte** : faites la modification dans la page française **et** dans la page anglaise correspondante. Les pages anglaises atteignent les images avec un niveau de plus : `../../assets/…` dans `en/pages/`, `../assets/…` dans `en/index.html`.
+- **Ajouter une page** : créez-la dans les deux langues avec le même nom, puis lancez `python outils/synchroniser_gabarit.py`. Sans équivalent anglais, le bouton EN mène à l'accueil anglais.
+- **Enseignants** : `assets/data/enseignants.js` reste la seule source (photos, contacts, liens, publications). Les textes anglais (grade, fonction, présentation, enseignements, domaines…) sont dans `assets/data/enseignants-en.js`, rangés par identifiant. Un champ absent de ce fichier s'affiche en français : pensez à le compléter quand vous ajoutez un enseignant.
+- **Vocabulaire retenu** : ENS = *Higher Teacher Training College (ENS)*, auditeurs libres = *auditing students*, concours = *entrance examination*, chargé de cours = *Senior Lecturer*, maître de conférences = *Associate Professor*.
+
 ## 9. Activer le formulaire de contact
 
 Le formulaire de `pages/contact.html` n'envoie rien pour l'instant : il affiche un message et l'adresse électronique. Pour l'activer avec Formspree (offre gratuite limitée) :
